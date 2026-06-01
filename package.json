@@ -1,0 +1,31 @@
+{
+  "name": "monnet_project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:qa": "cross-env NODE_ENV=qa npx playwright test",
+    "test:cert": "cross-env NODE_ENV=cert npx playwright test",
+    "test": "npx playwright test",
+    "report": "npx playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/crypto-js": "^4.2.2",
+    "@types/node": "^25.9.1",
+    "cross-env": "^10.1.0",
+    "playwright": "^1.60.0"
+  },
+  "dependencies": {
+    "crypto-js": "^4.2.0",
+    "dotenv": "^17.4.2",
+    "xlsx": "^0.18.5"
+  },
+  "directories": {
+    "test": "tests"
+  }
+}
